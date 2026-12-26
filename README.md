@@ -6,7 +6,7 @@
 
 ![Four things a robot must do, three of them passed](assets/home.png)
 
-**Status:** Working software, not online yet.
+**Status:** Online. [Try it live](https://abdallahmsoliman.github.io/proofbench/)
 
 **Built with:** JavaScript, HTML, CSS
 
@@ -26,11 +26,19 @@ Write what your prototype must do, with a number. Run the test, paste the data, 
 
 ## Start it
 
-Download the project and open `code/index.html` in your browser. You need nothing else.
+[Open it online](https://abdallahmsoliman.github.io/proofbench/), or download the project and open `code/index.html` in your browser. You need nothing else.
 
 ![Two runs of a robot in one picture](assets/runs.png)
 
 ![The report with a table of results](assets/report.png)
+
+## In this repository
+
+| Folder | What is inside |
+|---|---|
+| [code](code/) | The app |
+| [tests](tests/) | The automatic tests |
+| [assets](assets/) | The pictures |
 
 ## Built on
 
@@ -45,7 +53,6 @@ The idea, the design and the code are mine.
 To run the tests yourself:
 
 ```
-cd code
 node --test
 ```
 
@@ -72,7 +79,7 @@ The example comes from a simulator. No real robot was tested with it yet. It rea
 | `code/proof.js` | reads and measures the data |
 | `code/example.js` | two runs of a simulator |
 | `code/language.js`, `code/arabic.js` | the Arabic version |
-| `code/tests/` | tests |
+| `tests/` | tests |
 
 </details>
 

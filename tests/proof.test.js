@@ -1,4 +1,4 @@
-const test = require("node:test"), assert = require("node:assert"), Proof = require("../proof.js"), EXAMPLE = require("../example.js");
+const test = require("node:test"), assert = require("node:assert"), Proof = require("../code/proof.js"), EXAMPLE = require("../code/example.js");
 const near = (a, b, e = 1e-9) => assert.ok(Math.abs(a - b) <= e, `${a} is not ${b}`), T = Array.from({ length: 1001 }, (_, i) => i / 100), m = (kind, f, o) => Proof.measure(kind, T, T.map(f), o);
 
 test("a table with units, milliseconds, other separators and serial text", () => {
