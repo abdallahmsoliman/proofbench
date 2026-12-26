@@ -1,6 +1,6 @@
 # ProofBench
 
-[![Tests](https://github.com/EdroSoli/proofbench/actions/workflows/tests.yml/badge.svg)](https://github.com/EdroSoli/proofbench/actions/workflows/tests.yml)
+[![Tests](https://github.com/abdallahmsoliman/proofbench/actions/workflows/tests.yml/badge.svg)](https://github.com/abdallahmsoliman/proofbench/actions/workflows/tests.yml)
 
 **For students and makers who say that it works, and must prove it.**
 
@@ -96,4 +96,4 @@ The example comes from a simulator. No real robot was tested with it yet. It rea
 
 MIT, see [LICENSE](LICENSE).
 
-Made by [Abdallah Soliman](https://edrosoli.github.io/) · [LinkedIn](https://www.linkedin.com/in/abdallah392)
+Made by [Abdallah Soliman](https://abdallahmsoliman.github.io/) · [LinkedIn](https://www.linkedin.com/in/abdallah392)
