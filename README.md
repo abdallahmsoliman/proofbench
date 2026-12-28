@@ -20,6 +20,8 @@ Write what your prototype must do, with a number. Run the test, paste the data, 
 - Paste a table or the text of an Arduino
 - Get the overshoot, the time to settle and six more numbers
 - Put two runs on top of each other
+- Look closer at one moment of the graph
+- Add photos of your prototype and of every run, also in the report
 - See what you changed between two runs
 - Print a report for your supervisor
 - Use it in English or in Arabic
@@ -69,6 +71,7 @@ The example comes from a simulator. No real robot was tested with it yet. It rea
 - It measures only after the start of the test, for example the push. Between two rows it uses a straight line.
 - Every run keeps the rules and the setup of its own day. The data of a saved run cannot be changed.
 - When you open a file, all results are measured again. A result in a file is never believed.
+- Photos stay in your own browser, and a saved project has them too. They are made small, and the hidden data of the camera goes away.
 - The example comes from the simulator of Hold Steady.
 
 ### Files

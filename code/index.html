@@ -12,15 +12,16 @@
 <body>
 <header class="wide"><a class="name" href="#proof"><img src="../assets/icon.svg" alt="" width="40" height="40">ProofBench</a><nav aria-label="Main"><a href="#proof">Does it work?</a><a href="#runs">Runs</a><a href="#report">Report</a><a href="#data">My data</a></nav></header>
 <main>
-<section id="proof" class="wide"><div class="top"><div><h1 id="title"></h1><p id="about"></p></div><div id="total"></div></div><p class="buttons noprint"><button id="newrun" type="button">Test it now</button><button id="newrule" type="button" class="plain">Add something it must do</button><button id="project" type="button" class="plain">Change the project</button></p><p id="examplenote" class="small"></p><div id="rules"></div><div id="openfails"></div></section>
+<section id="proof" class="wide"><div class="top"><div><h1 id="title"></h1><p id="about"></p><div id="photo"></div></div><div id="total"></div></div><p class="buttons noprint"><button id="newrun" type="button">Test it now</button><button id="newrule" type="button" class="plain">Add something it must do</button><button id="project" type="button" class="plain">Change the project</button></p><p id="examplenote" class="small"></p><div id="rules"></div><div id="openfails"></div></section>
 <section id="runs" class="wide" hidden><h1>Runs</h1><p>Choose one or two runs, and put them on top of each other.</p><div class="bench"><div id="runlist"></div><div><div class="chartbar"><label>Show <select id="channel"></select></label><label class="tick"><input id="align" type="checkbox" checked> Start of the test at the same place</label></div><div id="chart"></div><p id="read" class="small" role="status"></p><div id="compare"></div></div></div></section>
 <section id="report" class="wide" hidden><p class="buttons noprint"><button id="print" type="button">Print, or save as PDF</button></p><div id="paper"></div></section>
-<section id="data" class="wide" hidden><h1>My data</h1><p>Everything stays in this browser. Nobody else can see it.</p><h2>Projects</h2><div id="projects"></div><h2>Copy for another computer</h2><p class="buttons"><button id="save" type="button" class="plain">Save this project</button><label class="button plain" for="open">Open a project</label><input id="open" type="file" accept=".json,application/json" class="hide"></p><p id="said" role="status"></p></section>
+<section id="data" class="wide" hidden><h1>My data</h1><p>Everything stays in this browser. Nobody else can see it. A saved project also has its photos.</p><h2>Projects</h2><div id="projects"></div><h2>Copy for another computer</h2><p class="buttons"><button id="save" type="button" class="plain">Save this project</button><label class="button plain" for="open">Open a project</label><input id="open" type="file" accept=".json,application/json" class="hide"></p><p id="said" role="status"></p></section>
 </main>
 <footer class="wide noprint"><p>Made by <a href="https://abdallahmsoliman.github.io/">Abdallah Soliman</a>. It measures and compares. You decide what is good enough.</p></footer>
 <dialog id="edit" aria-labelledby="edittitle"><form id="form" method="dialog"></form></dialog>
 <script src="example.js"></script>
 <script src="proof.js"></script>
+<script src="myphoto.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
