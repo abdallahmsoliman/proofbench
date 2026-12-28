@@ -16,7 +16,7 @@ Write what your prototype must do, with a number. Run the test, paste the data, 
 
 ## What you can do
 
-- Write what it must do, with a limit that you can measure
+- Choose a ready rule, like "it does not get too hot", or write your own with a limit that you can measure
 - Paste a table or the text of an Arduino
 - Get the overshoot, the time to settle and six more numbers
 - Put two runs on top of each other
